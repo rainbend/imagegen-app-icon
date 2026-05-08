@@ -1,0 +1,4 @@
+interface:
+  display_name: "ImageGen App Icon"
+  short_description: "Generate platform-ready app icon packs with ImageGen."
+  default_prompt: "Create an app icon pack for my app using ImageGen. Ask for the app purpose, platform targets, style preset, colors, and any existing brand constraints before generating."
